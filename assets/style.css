@@ -93,3 +93,8 @@ th{background:#f1f5f9}
 .toc li{margin:4px 0}
 .prose h2{scroll-margin-top:24px}
 @media(max-width:640px){.navlinks a{padding:10px 6px}footer.site a{display:inline-block;padding:8px 4px}}
+
+/* Cookie consent banner */
+.cookie-banner:not([hidden]){position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:640px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 18px;border-radius:12px;background:#0f2a4a;color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.35);font-size:14px;line-height:1.5}
+.cookie-banner a{color:#93c5fd;text-decoration:underline}
+.cookie-banner button{flex:0 0 auto;cursor:pointer;border:none;border-radius:8px;padding:9px 20px;background:#2563eb;color:#fff;font-weight:700;font-size:14px;font-family:inherit}

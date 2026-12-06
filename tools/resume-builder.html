@@ -607,5 +607,8 @@ if(!exampleMode){ var n=$("rb-example-note"); if(n) n.style.display="none"; }
 syncBinds(); renderEditors(); render(); saveSoon();
 })();
 </script>
+<!-- COOKIE-BANNER -->
+<div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden><span>We use cookies to improve your experience on ToolNest. Read our <a href="/privacy.html">Privacy Policy</a>.</span><button type="button" id="cookie-accept">Accept</button></div>
+<script>(function(){try{if(localStorage.getItem('toolnest-cookie-consent'))return;}catch(e){}var b=document.getElementById('cookie-banner');if(!b)return;b.hidden=false;document.getElementById('cookie-accept').addEventListener('click',function(){try{localStorage.setItem('toolnest-cookie-consent','accepted');}catch(e){}b.hidden=true;});})();</script>
 </body>
 </html>
